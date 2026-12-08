@@ -1,4 +1,6 @@
-# Master Prompt Pack
+# 🧠 Master Prompt Pack
+
+![Free AI Prompts](https://img.shields.io/badge/Free-AI%20Prompts-blue) [![Agensi.io](https://img.shields.io/badge/Agensi.io-Free%20AI%20Skills-purple)](https://www.agensi.io)
 
 Strong prompts that get the most out of any AI model — ChatGPT, Claude, Gemini, Copilot, or any other — for real work: coding, writing, planning, and research.
 
@@ -406,3 +408,14 @@ Explain your last answer again for a smart 14-year-old:
 | Pick a product or tool | Compare options before buying or choosing |
 | Learn a new skill | Learn any topic fast |
 | Fix a weak answer | Any follow-up prompt above |
+
+
+## 🔑 Keywords
+
+master prompt, prompt engineering, ai prompts, chatgpt prompts, claude prompts, gemini prompts, copy paste prompts, prompt library, productivity prompts, coding prompts, writing prompts
+
+## 🔗 More by MegaArtAiKing
+
+Free AI skills on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
+
+⭐ Star this repo if it helps you.
