@@ -410,6 +410,17 @@ Explain your last answer again for a smart 14-year-old:
 | Fix a weak answer | Any follow-up prompt above |
 
 
+## FAQ
+
+**I pasted a prompt and the AI asked about the brackets. What went wrong?**
+A `[BRACKET]` was left unreplaced. Search your pasted text for `[` before sending — every bracket should be swapped for your own details or deleted.
+
+**The first answer is still weak. Should I start a new chat?**
+Usually no. Stay in the same chat and use a follow-up prompt above (for example "Make it less generic" or "Check your own work") — the AI keeps your context and fixes the answer instead of starting from zero.
+
+**Do these prompts work on free AI plans?**
+Yes. They are plain text, so they work in any chat AI. Shorter prompts like the universal master prompt are the safest choice when a free plan has a message or length limit.
+
 ## 🔑 Keywords
 
 master prompt, prompt engineering, ai prompts, chatgpt prompts, claude prompts, gemini prompts, copy paste prompts, prompt library, productivity prompts, coding prompts, writing prompts
